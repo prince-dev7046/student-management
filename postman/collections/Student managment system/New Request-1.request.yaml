@@ -1,0 +1,5 @@
+$kind: http-request
+name: New Request
+url: http://127.0.0.1:8000/students/105
+method: GET
+order: 2000

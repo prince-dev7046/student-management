@@ -1,0 +1,16 @@
+$kind: http-request
+name: New Request
+url: http://127.0.0.1:8000/students
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \    \"id\": 103,\r
+
+    \    \"name\": \"denis\",\r
+
+    \    \"course\": \"agentic AI\"\r
+
+    }"
+order: 3000
